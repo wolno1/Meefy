@@ -114,7 +114,7 @@
 			img.loading = 'lazy';
 			img.decoding = 'async';
 			img.className = 'page';
-			img.alt = `Page ${index} of ${chKey}`;
+			//img.alt = `Page ${index} of ${chKey}`;
 			img.src = buildImageSrc(chKey,index);
 			img.addEventListener('load',()=>wrap.classList.remove('loading'));            
 			img.addEventListener('error',()=>{wrap.classList.remove('loading');wrap.classList.add('error');num.textContent += ' (error)';});
